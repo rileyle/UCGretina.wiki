@@ -1,11 +1,12 @@
-Cite: L.A.Riley, D.Weisshaar, H.L.Crawford et al., UCGretina GEANT4 simulation of the GRETINA Gamma-Ray Energy Tracking Array, Nucl. Instr. Meth. A1003, 165305 (2021)
+**Cite:** L.A.Riley, D.Weisshaar, H.L.Crawford et al., *UCGretina GEANT4 simulation of the GRETINA Gamma-Ray Energy Tracking Array*, Nucl. Instr. Meth. A1003, 165305 (2021)
 
-Contact: Lew Riley lriley@ursinus.edu
+**Contact:** Lew Riley lriley@ursinus.edu
 
 - Install git:
 
-`   $ sudo apt-get install git`
-
+```
+    $ sudo apt-get install git
+```
 - Make a local clone of the code.
 
 ```
@@ -28,7 +29,9 @@ Contact: Lew Riley lriley@ursinus.edu
 
 - To update to the latest version on the repository:
 
-`   $ git pull`
+```
+    $ git pull
+```
 
    ... and then recompile the codes (as above).
 
