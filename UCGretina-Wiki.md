@@ -7,14 +7,14 @@
 ```
     $ sudo apt-get install git
 ```
-- Make a local clone of the code.
+- Make a local copy of the repository.
 
 ```
     $ cd <directory where you want the code to live>
     $ git clone 
 ```
 
-- Source the bash scripts <PATH TO GEANT4>/bin/geant4.sh and <PATH TO geant4>/share/Geant4-10.7.1/geant4make/geant4make.sh provided with your Geant4 installation in order to configure your environment prior to compiling. (The first of these is necessary for running the compiled codes.)
+- Source the bash scripts `<PATH TO GEANT4>/bin/geant4.sh` and `<PATH TO geant4>/share/Geant4-10.7.1/geant4make/geant4make.sh` provided with your Geant4 installation in order to configure your environment prior to compiling. (The first of these is necessary for running the compiled codes.)
 
 - Compile the codes (only compile the LH Target and Scanning Table versions if you need them):
 
