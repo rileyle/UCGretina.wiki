@@ -14,7 +14,9 @@
     $ git clone 
 ```
 
-- Source the bash scripts `<PATH TO GEANT4>/bin/geant4.sh` and `<PATH TO geant4>/share/Geant4-10.7.1/geant4make/geant4make.sh` provided with your Geant4 installation in order to configure your environment prior to compiling. (The first of these is necessary for running the compiled codes.)
+- The main branch is geant4.10 (compatible with Geant4.10.07.p03). There is also a geant4.11 branch (tested with Geant4.11.0.p02), which you can access with `git checkout geant4.11`.
+
+- Source the bash scripts `<PATH TO GEANT4>/bin/geant4.sh` and `<PATH TO geant4>/share/Geant4-<major version>.<minor version>.<patch>/geant4make/geant4make.sh` provided with your Geant4 installation in order to configure your environment prior to compiling. (The first of these is necessary for running the compiled codes.)
 
 - Compile the codes (only compile the LH Target and Scanning Table versions if you need them):
 
