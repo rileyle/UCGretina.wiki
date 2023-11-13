@@ -11,7 +11,7 @@
 
 ```
     $ cd <directory where you want the code to live>
-    $ git clone 
+    $ git clone https://github.com/rileyle/UCGretina
 ```
 
 - The main branch is geant4.10 (compatible with Geant4.10.07.p03). There is also a geant4.11 branch (tested with Geant4.11.0.p02), which you can access with 
